@@ -1,1 +1,1 @@
-:
+For this final group project, since we are group of two. We separated our project into two parts. I responded to the receiver part and Amy responded to the transmitter. And we worked together all the time during this project. We figured out circuit building problems and coding problems together too.
