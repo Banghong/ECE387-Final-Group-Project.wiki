@@ -1,1 +1,1 @@
-:
+  Since this is a project built by two people. We did all the things together. I purpose to do the transmitter part. I built the transmitter and add the pushnuttona dn LED to this transmitter. If I push the pushbutton, The LED will turn on and the transmitter will send the correct radio siginal to the receiver. We figure out how to use the servo motor toether. 
