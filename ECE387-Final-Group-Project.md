@@ -8,15 +8,15 @@ we want to design this embedded system because we think this can make life easie
 
 ## Features for Transmitter&&Receiver
 
-Receiver module specification:                                            
+**Receiver module specification: **                                           
 Operation voltage: DC5V                                                                                                                                     
 Static Current: 4MA                                            
 Receiver frequency: 433.92MHZ; 315 Mhz                                            
 Sensitivity：－105DB                                            
 Dimension：30*14*7mm                                            
 External Antenna：32CM signal wire，spiral                                            
-Transmitter Module Specification:                                            
 
+**Transmitter Module Specification:  **                                          
 Operating voltage :3-12V                                            
 Operating frequency: 433.92MHz; 315Mhz                                            
 Standby current: 0mA                                            
