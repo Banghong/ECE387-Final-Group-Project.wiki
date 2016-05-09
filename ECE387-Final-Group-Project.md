@@ -27,6 +27,8 @@ Modulation mode: OOK (Amplitude Modulation)
 Operating Temperature: -10 ℃ ~ +70 ℃                                            
 Size: 19 × 19 × 8mm
 
+## Circuit SetUp
+
 ## References/Citations
 
 https://github.com/nabontra/ServoTimer2
