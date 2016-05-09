@@ -27,7 +27,13 @@ Modulation mode: OOK (Amplitude Modulation)
 Operating Temperature: -10 ℃ ~ +70 ℃                                            
 Size: 19 × 19 × 8mm
 
-## Circuit SetUp
+## Circuit Setup
+**Transmitter Part**
+![](http://a1.qpic.cn/psb?/V10WyXns3cMbV7/d*VGkearVgwE81Utsp6RU8Bh*WgkNX75Vv2gZBczwuU!/b/dHEBAAAAAAAA&bo=VQOAAgAAAAAFB*A!&rf=viewer_4)
+
+**Receiver Part**
+![](http://a2.qpic.cn/psb?/V10WyXns3cMbV7/kHYAV2v*J81dTB6moHFTTykVMwOs7W*qyf5oZN25iFI!/b/dAwBAAAAAAAA&bo=VQOAAgAAAAAFB*A!&rf=viewer_4)
+
 
 ## References/Citations
 
