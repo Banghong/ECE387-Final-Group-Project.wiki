@@ -7,8 +7,7 @@ For our final group project, we designed a embedded system that can open the doo
 we want to design this embedded system because we think this can make life easier. For the original key, if people lost their key, they need to change the door handle and get a new one. But they don’t need to do that by using this embedded system. They can change the correct radio signal for receiver and use a new transmitter. Also, people can use only one transmitter to control all the doors they need. We used the push button to control the transmitter to send the correct radio signal. If people want to control two different doors, they just need add one push button to the transmitter and use another radio signal. We also think it’s helpful for turning on the light after they open the door. 
 
 ## Features for Transmitter&&Receiver
-
-**Receiver module specification: **                                           
+**Receiver module specification:**                                         
 Operation voltage: DC5V                                                                                                                                     
 Static Current: 4MA                                            
 Receiver frequency: 433.92MHZ; 315 Mhz                                            
