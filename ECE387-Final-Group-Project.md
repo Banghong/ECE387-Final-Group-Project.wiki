@@ -15,7 +15,7 @@ Sensitivity：－105DB
 Dimension：30*14*7mm                                            
 External Antenna：32CM signal wire，spiral                                            
 
-**Transmitter Module Specification:  **                                          
+**Transmitter Module Specification:**                                     
 Operating voltage :3-12V                                            
 Operating frequency: 433.92MHz; 315Mhz                                            
 Standby current: 0mA                                            
